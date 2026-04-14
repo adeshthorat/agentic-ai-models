@@ -1,0 +1,3 @@
+Project Alpha deadline is June 30.
+Team members: Alice, Bob, and Charlie.
+We use AWS for hosting.
